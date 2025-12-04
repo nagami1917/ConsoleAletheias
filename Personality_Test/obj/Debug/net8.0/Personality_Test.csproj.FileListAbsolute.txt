@@ -1,0 +1,14 @@
+C:\Users\Nagami\source\repos\Personality_Test\bin\Debug\net8.0\Personality_Test.exe
+C:\Users\Nagami\source\repos\Personality_Test\bin\Debug\net8.0\Personality_Test.deps.json
+C:\Users\Nagami\source\repos\Personality_Test\bin\Debug\net8.0\Personality_Test.runtimeconfig.json
+C:\Users\Nagami\source\repos\Personality_Test\bin\Debug\net8.0\Personality_Test.dll
+C:\Users\Nagami\source\repos\Personality_Test\bin\Debug\net8.0\Personality_Test.pdb
+C:\Users\Nagami\source\repos\Personality_Test\obj\Debug\net8.0\Personality_Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nagami\source\repos\Personality_Test\obj\Debug\net8.0\Personality_Test.AssemblyInfoInputs.cache
+C:\Users\Nagami\source\repos\Personality_Test\obj\Debug\net8.0\Personality_Test.AssemblyInfo.cs
+C:\Users\Nagami\source\repos\Personality_Test\obj\Debug\net8.0\Personality_Test.csproj.CoreCompileInputs.cache
+C:\Users\Nagami\source\repos\Personality_Test\obj\Debug\net8.0\Personality_Test.dll
+C:\Users\Nagami\source\repos\Personality_Test\obj\Debug\net8.0\refint\Personality_Test.dll
+C:\Users\Nagami\source\repos\Personality_Test\obj\Debug\net8.0\Personality_Test.pdb
+C:\Users\Nagami\source\repos\Personality_Test\obj\Debug\net8.0\Personality_Test.genruntimeconfig.cache
+C:\Users\Nagami\source\repos\Personality_Test\obj\Debug\net8.0\ref\Personality_Test.dll
